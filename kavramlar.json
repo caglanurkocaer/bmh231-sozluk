@@ -1,0 +1,107 @@
+[
+  {
+    "id": 1,
+    "hafta": 3,
+    "terim": "HTTP Durum Kodu",
+    "tanim": "Tarayıcının yaptığı isteğin sunucuda nasıl sonuçlandığını gösteren üç basamaklı sayıdır. Örneğin 200 kodu isteğin başarılı olduğunu, 404 ise kaynağın bulunamadığını belirtir.",
+    "ornek": "MDN sözlüğünün ana sayfası için yapılan istekte durum kodunun 200 OK olarak dönmesi belgenin sorunsuz yüklendiğini gösterir."
+  },
+  {
+    "id": 2,
+    "hafta": 3,
+    "terim": "Content-Type Başlığı",
+    "tanim": "Sunucunun gönderdiği verinin hangi biçimde olduğunu tarayıcıya bildiren HTTP yanıt başlığıdır. Metin, HTML ya da JSON gibi türlerin doğru yorumlanmasını sağlar.",
+    "ornek": "Ağ trafiğinde bir API yanıtının Content-Type başlığının application/json olması gelen verinin JSON formatında işlenebileceğini gösterir."
+  },
+  {
+    "id": 3,
+    "hafta": 4,
+    "terim": "Anlamsal HTML Etiketleri",
+    "tanim": "Sayfa bölümlerinin amacını doğrudan anlatan HTML etiketleridir. Hem tarayıcıda yapıyı daha okunaklı kılar hem de erişilebilirlik araçlarına sayfa iskeletini net sunar.",
+    "ornek": "Bir web sayfasında üst menü için nav, sayfa alt bilgisi için footer ve ana içerik alanı için main etiketlerinin tercih edilmesi anlamsal işaretlemeye örnektir."
+  },
+  {
+    "id": 4,
+    "hafta": 4,
+    "terim": "Sayfa Kaynağı (Page Source)",
+    "tanim": "Sunucudan tarayıcıya ilk gelen ham HTML belgesinin kod halidir. Tarayıcıda Ctrl+U kısayoluyla görüntülenerek ilk yanıtta hangi metinlerin yer aldığı kontrol edilebilir.",
+    "ornek": "Sayfa kaynağında Ctrl+F ile başlık metni aratıldığında eşleşme çıkması içeriğin ilk HTML yanıtında bulunduğunu gösterir."
+  },
+  {
+    "id": 5,
+    "hafta": 5,
+    "terim": "DOM Ağacı",
+    "tanim": "HTML belgesinin tarayıcı belleğinde düğümler halinde temsil edilen hiyerarşik yapısıdır. Geliştirici araçlarındaki Elements sekmesi üzerinden canlı DOM yapısı incelenebilir.",
+    "ornek": "Sayfa yüklendikten sonra betiklerle eklenen bir düğüm ham sayfa kaynağında görünmese bile Elements sekmesindeki DOM ağacında yer alabilir."
+  },
+  {
+    "id": 6,
+    "hafta": 5,
+    "terim": "CSS Seçici (Selector)",
+    "tanim": "Stil kurallarının hangi HTML öğelerine uygulanacağını belirleyen ifadedir. Etiket adı, sınıf veya kimlik üzerinden hedeflenen elemanları seçmeyi sağlar.",
+    "ornek": "Bir kart bileşenini biçimlendirmek için article.post-event seçicisinin kullanılması yalnızca ilgili sınıfa sahip makale kutularını etkiler."
+  },
+  {
+    "id": 7,
+    "hafta": 6,
+    "terim": "Fetch / XHR İsteği",
+    "tanim": "Sayfanın tamamını yeniden yüklemeden arka planda sunucuyla veri alışverişi yapan asenkron ağ istekleridir. Genellikle dinamik içerik yükleme veya arama işlemlerinde kullanılır.",
+    "ornek": "Arama kutusuna kelime yazıldığında ya da sayfa etkileşiminde arka planda JSON döndüren bir fetch isteğinin tetiklenmesi bu yapıya örnektir."
+  },
+  {
+    "id": 8,
+    "hafta": 6,
+    "terim": "Önbellek (Cache)",
+    "tanim": "Sık kullanılan verilerin veya ağ kaynaklarının daha hızlı erişim için geçici olarak saklanmasıdır. Ağ analizi yaparken yanıtların önbellekten mi yoksa ağdan mı geldiğine dikkat edilmelidir.",
+    "ornek": "Network sekmesinde Disable cache kutusu işaretlenip sayfa yenilendiğinde kaynakların önbellek yerine ağ üzerinden taze olarak çekilmesi sağlanır."
+  },
+  {
+    "id": 9,
+    "hafta": 7,
+    "terim": "Frontend Framework",
+    "tanim": "Kullanıcı arayüzü geliştirmeyi bileşenler ve hazır yapılar üzerinden düzenleyen yazılım çatısıdır. Sayfa kaynağında veya DOM yapısında framework'e özgü öznitelik ve izler bırakabilir.",
+    "ornek": "Bir uygulamada ng-version, data-v- veya __NEXT_DATA__ gibi ifadelerin görülmesi belirli bir frontend çatısının kullanıldığına dair ipucu verir."
+  },
+  {
+    "id": 10,
+    "hafta": 7,
+    "terim": "İstemci Taraflı İşleme",
+    "tanim": "Arayüzün oluşturulması ve güncellenmesi işinin önemli bir kısmının kullanıcının tarayıcısında JavaScript ile yapılmasıdır. Bu yaklaşımda ilk HTML yanıtı boş veya iskelet yapıda gelebilir.",
+    "ornek": "Sayfa açıldıktan sonra JavaScript kodlarının çalışmasıyla içeriğin ekrana çizilmesi istemci taraflı işleme davranışını gösterir."
+  },
+  {
+    "id": 11,
+    "hafta": 9,
+    "terim": "JSON Veri Biçimi",
+    "tanim": "Anahtar-değer çiftleri ve dizilerle yapılandırılmış, okunması ve ayrıştırılması kolay metin tabanlı veri formatıdır. Web servislerinde ve yapılandırma dosyalarında yaygın olarak kullanılır.",
+    "ornek": "Her kavramın id, hafta, terim, tanim ve ornek alanlarıyla bir JSON dizisi içinde tutulması sözlük verisini düzenli biçimde saklamayı sağlar."
+  },
+  {
+    "id": 12,
+    "hafta": 9,
+    "terim": "Sürüm Kontrolü ve Commit",
+    "tanim": "Kod ve belge dosyalarındaki değişikliklerin zaman içinde kayıt altına alınmasını sağlayan yapıdır. Her commit, yapılan düzenlemenin ne zaman ve hangi içerikle eklendiğini belgeler.",
+    "ornek": "GitHub deposuna önce README.md dosyasının ve ertesi gün kavramlar.json dosyasının commit edilmesi değişiklik geçmişini günlere yayar."
+  },
+  {
+    "id": 13,
+    "hafta": 3,
+    "terim": "Tarayıcı Geliştirici Araçları",
+    "tanim": "Web sayfalarının ağ trafiğini, DOM yapısını, stillerini ve çalışan betiklerini incelemeye yarayan yerleşik araç setidir. Hata ayıklama ve sayfa davranışını gözlemleme için temel yardımcıdır.",
+    "ornek": "F12 ile açılan panelde Network ve Elements sekmeleri kullanılarak bir sitenin istekleri ve etiket yapısı adım adım incelenebilir."
+  },
+  {
+    "id": 14,
+    "hafta": 5,
+    "terim": "Erişilebilirlik ve Yapısal Etiketler",
+    "tanim": "Ekran okuyucular ve yardımcı teknolojilerin sayfa içeriğini doğru sırayla algılamasını destekleyen işaretleme yaklaşımıdır. Doğru etiket seçimi kullanıcı deneyimini doğrudan iyileştirir.",
+    "ornek": "Sayfa başlığı, gezinme menüsü ve alt bilginin ayrı bölgeler olarak işaretlenmesi kullanıcıların aradıkları bölüme daha hızlı ulaşmasını sağlar."
+  },
+  {
+    "id": 15,
+    "hafta": 9,
+    "terim": "JSON Geçerlilik Doğrulaması",
+    "tanim": "Bir JSON dosyasının sözdizimi kurallarına eksiksiz uyduğunu kontrol etme işlemidir. Hatalı virgül veya eksik tırnak gibi sorunların erken fark edilmesini sağlar.",
+    "ornek": "kavramlar.json dosyası kaydedildikten sonra bir JSON doğrulayıcı ile kontrol edilerek ayrıştırma hatası olmadığından emin olunur."
+  }
+]
