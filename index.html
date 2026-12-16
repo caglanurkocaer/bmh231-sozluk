@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BMH231 Kavram Sözlüğü – ÇağlaNur Kocaer</title>
+  <link rel="stylesheet" href="stil.css">
+</head>
+<body>
+  <header class="ust-bilgi">
+    <div class="kapsayici">
+      <h1>BMH231 Web Programlama Kavram Sözlüğü</h1>
+      <p class="aciklama">Web programlama dersi boyunca işlenen temel kavramları, İngilizce karşılıklarını ve örnek kullanımlarını bir araya getiren sözlük.</p>
+      <p class="hazirlayan">Hazırlayan: ÇağlaNur Kocaer</p>
+    </div>
+  </header>
+
+  <section class="arac-cubugu-bolumu" aria-label="Arama ve hafta filtresi">
+    <div class="kapsayici arac-cubugu">
+      <div class="arama-grubu">
+        <label for="arama">Kavram Ara:</label>
+        <input type="search" id="arama" name="arama" placeholder="Terim veya tanım yazın...">
+      </div>
+      <div class="hafta-dugmeleri" role="group" aria-label="Haftaya göre filtrele">
+        <button type="button" class="hafta-dugmesi aktif">Tümü</button>
+        <button type="button" class="hafta-dugmesi">Hafta 3</button>
+        <button type="button" class="hafta-dugmesi">Hafta 4</button>
+        <button type="button" class="hafta-dugmesi">Hafta 5</button>
+        <button type="button" class="hafta-dugmesi">Hafta 6</button>
+        <button type="button" class="hafta-dugmesi">Hafta 7</button>
+        <button type="button" class="hafta-dugmesi">Hafta 9</button>
+        <button type="button" class="hafta-dugmesi">Hafta 10</button>
+        <button type="button" class="hafta-dugmesi">Hafta 11</button>
+      </div>
+    </div>
+  </section>
+
+  <main class="kapsayici">
+    <section class="kart-listesi" aria-label="Kavram kartları">
+      <article class="kart">
+        <h2>HTTP Durum Kodu <span class="ingilizce">HTTP Status Code</span></h2>
+        <p class="etiket">Hafta 3</p>
+        <p>İsteğin sunucuda nasıl sonuçlandığını gösteren üç basamaklı sayıdır (200 OK gibi).</p>
+        <p class="ornek"><strong>Örnek:</strong> Tarayıcıda bozok.edu.tr açıldığında Network sekmesinde 200 OK durum kodu görülür.</p>
+      </article>
+
+      <article class="kart">
+        <h2>Anlamsal HTML Etiketleri <span class="ingilizce">Semantic HTML Tags</span></h2>
+        <p class="etiket">Hafta 4</p>
+        <p>Sayfadaki bölümlerin ne amaçla kullanıldığını doğrudan gösteren etiketlerdir.</p>
+        <p class="ornek"><strong>Örnek:</strong> MDN sayfasında üst kısım için &lt;header&gt;, ana içerik için &lt;main&gt; etiketi kullanılmıştır.</p>
+      </article>
+
+      <article class="kart">
+        <h2>DOM Ağacı <span class="ingilizce">Document Object Model</span></h2>
+        <p class="etiket">Hafta 5</p>
+        <p>HTML belgesinin tarayıcı belleğindeki ağaç yapısındaki halidir.</p>
+        <p class="ornek"><strong>Örnek:</strong> Geliştirici araçlarındaki Elements sekmesinde sayfanın canlı DOM ağacı incelenir.</p>
+      </article>
+
+      <article class="kart">
+        <h2>Fetch / XHR İsteği <span class="ingilizce">Fetch / XMLHttpRequest</span></h2>
+        <p class="etiket">Hafta 6</p>
+        <p>Sayfayı yenilemeden arka planda veri alışverişi yapan istektir.</p>
+        <p class="ornek"><strong>Örnek:</strong> MDN sözlük arama kutusuna yazı yazıldığında arka planda JSON yanıtı dönen bir istek gönderilir.</p>
+      </article>
+
+      <article class="kart">
+        <h2>İstemci Taraflı İşleme <span class="ingilizce">Client-Side Rendering (CSR)</span></h2>
+        <p class="etiket">Hafta 7</p>
+        <p>Arayüzün tarayıcı tarafında JavaScript ile oluşturulmasıdır.</p>
+        <p class="ornek"><strong>Örnek:</strong> Final projesinde kavram kartlarının kavramlar.json dosyasından JavaScript ile üretilmesi.</p>
+      </article>
+
+      <article class="kart">
+        <h2>JSON Veri Biçimi <span class="ingilizce">JavaScript Object Notation</span></h2>
+        <p class="etiket">Hafta 9</p>
+        <p>Anahtar-değer ve dizi yapısıyla veri tutan metin tabanlı formattır.</p>
+        <p class="ornek"><strong>Örnek:</strong> Bu sözlükteki tüm kavramlar kavramlar.json dosyasında JSON dizisi olarak saklanır.</p>
+      </article>
+    </section>
+  </main>
+
+  <footer class="alt-bilgi">
+    <div class="kapsayici">
+      <p>BMH231 Web Programlama • Öğrenci No: 16008125090 • 2026</p>
+    </div>
+  </footer>
+</body>
+</html>
