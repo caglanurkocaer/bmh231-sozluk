@@ -1,107 +1,202 @@
 [
   {
     "id": 1,
-    "hafta": 3,
     "terim": "HTTP Durum Kodu",
-    "tanim": "Tarayıcının yaptığı isteğin sunucuda nasıl sonuçlandığını gösteren üç basamaklı sayıdır. Örneğin 200 kodu isteğin başarılı olduğunu, 404 ise kaynağın bulunamadığını belirtir.",
-    "ornek": "MDN sözlüğünün ana sayfası için yapılan istekte durum kodunun 200 OK olarak dönmesi belgenin sorunsuz yüklendiğini gösterir."
+    "ingilizce": "HTTP Status Code",
+    "hafta": 3,
+    "tanim": "İsteğin sunucuda nasıl sonuçlandığını gösteren üç basamaklı sayıdır (200 OK gibi).",
+    "ornek": "Tarayıcıda bozok.edu.tr açıldığında Network sekmesinde 200 OK durum kodu görülür."
   },
   {
     "id": 2,
-    "hafta": 3,
     "terim": "Content-Type Başlığı",
-    "tanim": "Sunucunun gönderdiği verinin hangi biçimde olduğunu tarayıcıya bildiren HTTP yanıt başlığıdır. Metin, HTML ya da JSON gibi türlerin doğru yorumlanmasını sağlar.",
-    "ornek": "Ağ trafiğinde bir API yanıtının Content-Type başlığının application/json olması gelen verinin JSON formatında işlenebileceğini gösterir."
+    "ingilizce": "Content-Type Header",
+    "hafta": 3,
+    "tanim": "Sunucunun gönderdiği verinin türünü (HTML, JSON vb.) tarayıcıya bildirir.",
+    "ornek": "HTML belgelerinde text/html; charset=utf-8, JSON yanıtlarında application/json döner."
   },
   {
     "id": 3,
-    "hafta": 4,
-    "terim": "Anlamsal HTML Etiketleri",
-    "tanim": "Sayfa bölümlerinin amacını doğrudan anlatan HTML etiketleridir. Hem tarayıcıda yapıyı daha okunaklı kılar hem de erişilebilirlik araçlarına sayfa iskeletini net sunar.",
-    "ornek": "Bir web sayfasında üst menü için nav, sayfa alt bilgisi için footer ve ana içerik alanı için main etiketlerinin tercih edilmesi anlamsal işaretlemeye örnektir."
+    "terim": "Tarayıcı Geliştirici Araçları",
+    "ingilizce": "Browser Developer Tools",
+    "hafta": 3,
+    "tanim": "F12 ile açılıp ağ isteklerini ve sayfa yapısını incelemeye yarayan araçtır.",
+    "ornek": "Microsoft Edge üzerinde F12 tuşuna basılarak Network ve Elements sekmeleri incelenir."
   },
   {
     "id": 4,
+    "terim": "Anlamsal HTML Etiketleri",
+    "ingilizce": "Semantic HTML Tags",
     "hafta": 4,
-    "terim": "Sayfa Kaynağı (Page Source)",
-    "tanim": "Sunucudan tarayıcıya ilk gelen ham HTML belgesinin kod halidir. Tarayıcıda Ctrl+U kısayoluyla görüntülenerek ilk yanıtta hangi metinlerin yer aldığı kontrol edilebilir.",
-    "ornek": "Sayfa kaynağında Ctrl+F ile başlık metni aratıldığında eşleşme çıkması içeriğin ilk HTML yanıtında bulunduğunu gösterir."
+    "tanim": "Sayfadaki bölümlerin ne amaçla kullanıldığını doğrudan gösteren etiketlerdir.",
+    "ornek": "MDN sayfasında üst alan için <header>, ana içerik için <main> ve alt bilgi için <footer> kullanılmıştır."
   },
   {
     "id": 5,
-    "hafta": 5,
-    "terim": "DOM Ağacı",
-    "tanim": "HTML belgesinin tarayıcı belleğinde düğümler halinde temsil edilen hiyerarşik yapısıdır. Geliştirici araçlarındaki Elements sekmesi üzerinden canlı DOM yapısı incelenebilir.",
-    "ornek": "Sayfa yüklendikten sonra betiklerle eklenen bir düğüm ham sayfa kaynağında görünmese bile Elements sekmesindeki DOM ağacında yer alabilir."
+    "terim": "Sayfa Kaynağı (Page Source)",
+    "ingilizce": "View Page Source",
+    "hafta": 4,
+    "tanim": "Sunucudan ilk gelen ham HTML kodunun Ctrl+U ile açılan halidir.",
+    "ornek": "Ctrl+U ile açılan kaynak kodda sunucunun gönderdiği başlangıç HTML içeriği doğrulanır."
   },
   {
     "id": 6,
-    "hafta": 5,
-    "terim": "CSS Seçici (Selector)",
-    "tanim": "Stil kurallarının hangi HTML öğelerine uygulanacağını belirleyen ifadedir. Etiket adı, sınıf veya kimlik üzerinden hedeflenen elemanları seçmeyi sağlar.",
-    "ornek": "Bir kart bileşenini biçimlendirmek için article.post-event seçicisinin kullanılması yalnızca ilgili sınıfa sahip makale kutularını etkiler."
+    "terim": "Viewport Meta Etiketi",
+    "ingilizce": "Viewport Meta Tag",
+    "hafta": 4,
+    "tanim": "Sayfanın mobil cihaz ekran genişliğine göre ölçeklenmesini sağlayan meta etiketidir.",
+    "ornek": "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\"> satırı mobil uyumu sağlar."
   },
   {
     "id": 7,
-    "hafta": 6,
-    "terim": "Fetch / XHR İsteği",
-    "tanim": "Sayfanın tamamını yeniden yüklemeden arka planda sunucuyla veri alışverişi yapan asenkron ağ istekleridir. Genellikle dinamik içerik yükleme veya arama işlemlerinde kullanılır.",
-    "ornek": "Arama kutusuna kelime yazıldığında ya da sayfa etkileşiminde arka planda JSON döndüren bir fetch isteğinin tetiklenmesi bu yapıya örnektir."
+    "terim": "DOM Ağacı",
+    "ingilizce": "Document Object Model",
+    "hafta": 5,
+    "tanim": "HTML belgesinin tarayıcı belleğindeki ağaç yapısındaki halidir.",
+    "ornek": "Geliştirici araçlarındaki Elements sekmesinde sayfanın canlı DOM ağacı görüntülenir."
   },
   {
     "id": 8,
-    "hafta": 6,
-    "terim": "Önbellek (Cache)",
-    "tanim": "Sık kullanılan verilerin veya ağ kaynaklarının daha hızlı erişim için geçici olarak saklanmasıdır. Ağ analizi yaparken yanıtların önbellekten mi yoksa ağdan mı geldiğine dikkat edilmelidir.",
-    "ornek": "Network sekmesinde Disable cache kutusu işaretlenip sayfa yenilendiğinde kaynakların önbellek yerine ağ üzerinden taze olarak çekilmesi sağlanır."
+    "terim": "CSS Seçici (Selector)",
+    "ingilizce": "CSS Selector",
+    "hafta": 5,
+    "tanim": "Stil kurallarının hangi HTML elemanlarına uygulanacağını seçer.",
+    "ornek": ".kart seçicisi ile yalnızca kart sınıfına sahip <article> elemanlarına kenarlık ve gölge verilir."
   },
   {
     "id": 9,
-    "hafta": 7,
-    "terim": "Frontend Framework",
-    "tanim": "Kullanıcı arayüzü geliştirmeyi bileşenler ve hazır yapılar üzerinden düzenleyen yazılım çatısıdır. Sayfa kaynağında veya DOM yapısında framework'e özgü öznitelik ve izler bırakabilir.",
-    "ornek": "Bir uygulamada ng-version, data-v- veya __NEXT_DATA__ gibi ifadelerin görülmesi belirli bir frontend çatısının kullanıldığına dair ipucu verir."
+    "terim": "Erişilebilirlik ve Yapısal Etiketler",
+    "ingilizce": "Accessibility and Landmark Tags",
+    "hafta": 5,
+    "tanim": "Sayfa bölgelerinin düzenli ve anlaşılır ayrılmasını sağlayan işaretlemedir.",
+    "ornek": "Arama kutusuna <label for=\"arama\"> bağlamak ekran okuyucuların alanı tanımasını kolaylaştırır."
   },
   {
     "id": 10,
-    "hafta": 7,
-    "terim": "İstemci Taraflı İşleme",
-    "tanim": "Arayüzün oluşturulması ve güncellenmesi işinin önemli bir kısmının kullanıcının tarayıcısında JavaScript ile yapılmasıdır. Bu yaklaşımda ilk HTML yanıtı boş veya iskelet yapıda gelebilir.",
-    "ornek": "Sayfa açıldıktan sonra JavaScript kodlarının çalışmasıyla içeriğin ekrana çizilmesi istemci taraflı işleme davranışını gösterir."
+    "terim": "CSS Grid ve Flexbox",
+    "ingilizce": "CSS Grid and Flexbox",
+    "hafta": 5,
+    "tanim": "Sayfa elemanlarını tek boyutlu (Flexbox) veya iki boyutlu (Grid) düzende hizalayan CSS yerleşim sistemleridir.",
+    "ornek": "Araç çubuğunda Flexbox (flex-wrap), kart listesinde ise repeat(auto-fit, minmax(250px, 1fr)) ile Grid kullanılır."
   },
   {
     "id": 11,
-    "hafta": 9,
-    "terim": "JSON Veri Biçimi",
-    "tanim": "Anahtar-değer çiftleri ve dizilerle yapılandırılmış, okunması ve ayrıştırılması kolay metin tabanlı veri formatıdır. Web servislerinde ve yapılandırma dosyalarında yaygın olarak kullanılır.",
-    "ornek": "Her kavramın id, hafta, terim, tanim ve ornek alanlarıyla bir JSON dizisi içinde tutulması sözlük verisini düzenli biçimde saklamayı sağlar."
+    "terim": "Fetch / XHR İsteği",
+    "ingilizce": "Fetch / XMLHttpRequest",
+    "hafta": 6,
+    "tanim": "Sayfayı yenilemeden arka planda veri alışverişi yapan istektir.",
+    "ornek": "MDN sözlük arama kutusuna yazı yazıldığında arka planda JSON yanıtı dönen bir istek atılır."
   },
   {
     "id": 12,
-    "hafta": 9,
-    "terim": "Sürüm Kontrolü ve Commit",
-    "tanim": "Kod ve belge dosyalarındaki değişikliklerin zaman içinde kayıt altına alınmasını sağlayan yapıdır. Her commit, yapılan düzenlemenin ne zaman ve hangi içerikle eklendiğini belgeler.",
-    "ornek": "GitHub deposuna önce README.md dosyasının ve ertesi gün kavramlar.json dosyasının commit edilmesi değişiklik geçmişini günlere yayar."
+    "terim": "Önbellek (Cache)",
+    "ingilizce": "Browser Cache",
+    "hafta": 6,
+    "tanim": "Kaynakların geçici saklanmasıdır; Disable cache ile ağdan yeniden çekilir.",
+    "ornek": "Network sekmesinde Disable cache işaretlenerek sayfanın tüm kaynakları sıfırdan indirilir."
   },
   {
     "id": 13,
-    "hafta": 3,
-    "terim": "Tarayıcı Geliştirici Araçları",
-    "tanim": "Web sayfalarının ağ trafiğini, DOM yapısını, stillerini ve çalışan betiklerini incelemeye yarayan yerleşik araç setidir. Hata ayıklama ve sayfa davranışını gözlemleme için temel yardımcıdır.",
-    "ornek": "F12 ile açılan panelde Network ve Elements sekmeleri kullanılarak bir sitenin istekleri ve etiket yapısı adım adım incelenebilir."
+    "terim": "Frontend Framework",
+    "ingilizce": "Frontend Framework",
+    "hafta": 7,
+    "tanim": "Kullanıcı arayüzünü düzenlemek için kullanılan yazılım çatısıdır.",
+    "ornek": "React, Vue veya Angular gibi araçlar bileşen tabanlı kullanıcı arayüzleri geliştirmeyi kolaylaştırır."
   },
   {
     "id": 14,
-    "hafta": 5,
-    "terim": "Erişilebilirlik ve Yapısal Etiketler",
-    "tanim": "Ekran okuyucular ve yardımcı teknolojilerin sayfa içeriğini doğru sırayla algılamasını destekleyen işaretleme yaklaşımıdır. Doğru etiket seçimi kullanıcı deneyimini doğrudan iyileştirir.",
-    "ornek": "Sayfa başlığı, gezinme menüsü ve alt bilginin ayrı bölgeler olarak işaretlenmesi kullanıcıların aradıkları bölüme daha hızlı ulaşmasını sağlar."
+    "terim": "İstemci Taraflı İşleme",
+    "ingilizce": "Client-Side Rendering (CSR)",
+    "hafta": 7,
+    "tanim": "Arayüzün tarayıcı tarafında JavaScript ile oluşturulmasıdır.",
+    "ornek": "Boş bir kök HTML belgesine JavaScript ile kavramlar.json verisi çekilerek kartların eklenmesi."
   },
   {
     "id": 15,
+    "terim": "JSON Veri Biçimi",
+    "ingilizce": "JavaScript Object Notation",
     "hafta": 9,
+    "tanim": "Anahtar-değer ve dizi yapısıyla veri tutan metin tabanlı formattır.",
+    "ornek": "Bu sözlükteki kavramlar id, terim, ingilizce, hafta, tanim ve ornek alanlarıyla JSON dizisinde tutulur."
+  },
+  {
+    "id": 16,
+    "terim": "Sürüm Kontrolü ve Commit",
+    "ingilizce": "Version Control and Commit",
+    "hafta": 9,
+    "tanim": "Dosyalardaki değişikliklerin farklı zamanlarda kayıt altına alınmasıdır.",
+    "ornek": "Git deposunda 'Kart yapısı eklendi' ve 'Grid düzeni yapıldı' şeklinde ayrı commitler oluşturulması."
+  },
+  {
+    "id": 17,
     "terim": "JSON Geçerlilik Doğrulaması",
-    "tanim": "Bir JSON dosyasının sözdizimi kurallarına eksiksiz uyduğunu kontrol etme işlemidir. Hatalı virgül veya eksik tırnak gibi sorunların erken fark edilmesini sağlar.",
-    "ornek": "kavramlar.json dosyası kaydedildikten sonra bir JSON doğrulayıcı ile kontrol edilerek ayrıştırma hatası olmadığından emin olunur."
+    "ingilizce": "JSON Validation",
+    "hafta": 9,
+    "tanim": "JSON dosyasında tırnak, virgül ve parantez hatası olmadığını kontrol etmektir.",
+    "ornek": "kavramlar.json dosyasının sonunda fazladan virgül kalmadığını JSON doğrulayıcı ile test etmek."
+  },
+  {
+    "id": 18,
+    "terim": "Sunucu Taraflı İşleme (SSR)",
+    "ingilizce": "Server-Side Rendering",
+    "hafta": 10,
+    "tanim": "HTML içeriğinin her istekte sunucu tarafında oluşturulup tarayıcıya hazır gönderilmesidir.",
+    "ornek": "bozok.edu.tr açıldığında duyuru başlıklarının doğrudan sunucudan gelen HTML içinde yer alması."
+  },
+  {
+    "id": 19,
+    "terim": "Statik Site Üretimi (SSG)",
+    "ingilizce": "Static Site Generation",
+    "hafta": 10,
+    "tanim": "HTML sayfalarının derleme aşamasında önceden oluşturulup sunucudan doğrudan sunulmasıdır.",
+    "ornek": "GitHub Pages üzerinde yayınlanan bu sözlük sayfasının hazır index.html dosyasının tarayıcıya iletilmesi."
+  },
+  {
+    "id": 20,
+    "terim": "Hidrasyon",
+    "ingilizce": "Hydration",
+    "hafta": 10,
+    "tanim": "Sunucudan gelen statik HTML yapısına tarayıcıda JavaScript ile etkileşim ve olay dinleyicilerinin bağlanmasıdır.",
+    "ornek": "Sayfa ilk anda HTML olarak göründükten hemen sonra butonların tıklanabilir hale gelmesi."
+  },
+  {
+    "id": 21,
+    "terim": "Meta-Framework",
+    "ingilizce": "Meta-Framework",
+    "hafta": 10,
+    "tanim": "Frontend framework'lerin üzerine yönlendirme, SSR ve SSG gibi yetenekler ekleyen üst çatılardır.",
+    "ornek": "React tabanlı Next.js veya Vue tabanlı Nuxt kullanımı."
+  },
+  {
+    "id": 22,
+    "terim": "REST API",
+    "ingilizce": "Representational State Transfer API",
+    "hafta": 11,
+    "tanim": "HTTP protokolü üzerinden kaynaklara standart URL'ler ve yöntemlerle erişim sağlayan arayüzdür.",
+    "ornek": "Bir backend sunucusunun /api/kavramlar adresinden JSON formatında kavram listesi döndürmesi."
+  },
+  {
+    "id": 23,
+    "terim": "HTTP İstek Yöntemleri",
+    "ingilizce": "HTTP Request Methods",
+    "hafta": 11,
+    "tanim": "Sunucudan veri okuma (GET), ekleme (POST), güncelleme (PUT) ve silme (DELETE) işlemlerini belirler.",
+    "ornek": "Sayfa içeriğini alırken GET, form veya API verisi gönderirken POST isteği kullanılması."
+  },
+  {
+    "id": 24,
+    "terim": "Ara Katman Yazılımı",
+    "ingilizce": "Middleware",
+    "hafta": 11,
+    "tanim": "Backend sunucusunda gelen istek ile son yanıt arasına girerek kimlik doğrulama veya kayıt tutma gibi işleri yapan yazılımdır.",
+    "ornek": "Kullanıcı oturumunu kontrol edip yetkisiz istekleri durduran Express.js ara katmanı."
+  },
+  {
+    "id": 25,
+    "terim": "İlişkisel ve NoSQL Veritabanları",
+    "ingilizce": "Relational and NoSQL Databases",
+    "hafta": 11,
+    "tanim": "Verileri tablo-satır (SQL) ya da belge/anahtar-değer (NoSQL) yapısında kalıcı olarak saklayan sistemlerdir.",
+    "ornek": "PostgreSQL tablo yapısıyla ilişkisel veri tutarken MongoDB JSON benzeri belgelerle çalışır."
   }
 ]
