@@ -1,6 +1,9 @@
 const kartListesi = document.getElementById("kart-listesi");
 const durumBilgisi = document.getElementById("durum-bilgisi");
 let kavramlar = [];
+const aramaKutusu = document.getElementById("arama");
+const haftaDugmeleri = document.querySelectorAll(".hafta-dugmesi");
+let seciliHafta = "Tümü";
 function kartlariCiz(liste) {
   kartListesi.textContent = "";
 
@@ -41,10 +44,45 @@ async function kavramlariYukle() {
     if (!yanit.ok) throw new Error("HTTP " + yanit.status);
     kavramlar = await yanit.json();
     kartlariCiz(kavramlar);
-    durumBilgisi.textContent = kavramlar.length + " kavram gösteriliyor";
+    filtreleVeCiz();
   } catch (hata) {
     durumBilgisi.textContent = "Kavramlar yüklenirken bir hata oluştu: " + hata.message;
   }
 }
+function filtreleVeCiz() {
+  const aranan = aramaKutusu.value.trim().toLocaleLowerCase("tr");
 
+  const filtrelenmis = kavramlar.filter((kavram) => {
+    const haftaUygun =
+      seciliHafta === "Tümü" || ("Hafta " + kavram.hafta) === seciliHafta;
+
+    const terimKucuk = kavram.terim.toLocaleLowerCase("tr");
+    const tanimKucuk = kavram.tanim.toLocaleLowerCase("tr");
+    const aramaUygun =
+      aranan === "" || terimKucuk.includes(aranan) || tanimKucuk.includes(aranan);
+
+    return haftaUygun && aramaUygun;
+  });
+
+  kartlariCiz(filtrelenmis);
+
+  if (filtrelenmis.length === 0) {
+    durumBilgisi.textContent = "Aramanıza uygun kavram yok.";
+  } else {
+    durumBilgisi.textContent = filtrelenmis.length + " kavram gösteriliyor";
+  }
+}
+
+aramaKutusu.addEventListener("input", filtreleVeCiz);
+
+for (const dugme of haftaDugmeleri) {
+  dugme.addEventListener("click", () => {
+    for (const diger of haftaDugmeleri) {
+      diger.classList.remove("aktif");
+    }
+    dugme.classList.add("aktif");
+    seciliHafta = dugme.textContent.trim();
+    filtreleVeCiz();
+  });
+}
 kavramlariYukle();
