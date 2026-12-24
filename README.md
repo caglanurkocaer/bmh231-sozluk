@@ -1,7 +1,7 @@
 # BMH231 Web Programlama – Kavram Sözlüğü
 
 **Hazırlayan:** ÇağlaNur Kocaer (16008125090)  
-**Yayındaki Site:** https://caglarnurkocaer.github.io/bmh231-sozluk/
+**Yayındaki Site:** https://caglanurkocaer.github.io/bmh231-sozluk/
 
 ## Proje Hakkında
 Bu depo, BMH231 Web Programlama dersi kapsamında hazırlanan Kavram Sözlüğü projesini içerir. Ödev 3'te oluşturulan temel kavram listesi Ödev 4 ile birlikte 25 kavrama çıkarılmış, semantik HTML5 ve duyarlı CSS (Flexbox/Grid) iskeleti eklenerek GitHub Pages üzerinde yayına alınmıştır.
