@@ -32,8 +32,9 @@ function kartlariCiz(liste) {
     ornekBaslik.textContent = "Örnek: ";
     ornek.appendChild(ornekBaslik);
     ornek.appendChild(document.createTextNode(kavram.ornek));
-
-    kart.append(baslik, haftaEtiketi, tanim, ornek);
+    ornek.hidden = true;
+    
+    kart.append(baslik, haftaEtiketi, ornekDugmesi, tanim, ornek);
     kartListesi.appendChild(kart);
   }
 }
@@ -43,7 +44,7 @@ async function kavramlariYukle() {
     const yanit = await fetch("kavramlar.json");
     if (!yanit.ok) throw new Error("HTTP " + yanit.status);
     kavramlar = await yanit.json();
-    kartlariCiz(kavramlar);
+    
     filtreleVeCiz();
   } catch (hata) {
     durumBilgisi.textContent = "Kavramlar yüklenirken bir hata oluştu: " + hata.message;
