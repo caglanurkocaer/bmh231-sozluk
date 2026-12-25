@@ -198,5 +198,45 @@
     "hafta": 11,
     "tanim": "Verileri tablo-satır (SQL) ya da belge/anahtar-değer (NoSQL) yapısında kalıcı olarak saklayan sistemlerdir.",
     "ornek": "PostgreSQL tablo yapısıyla ilişkisel veri tutarken MongoDB JSON benzeri belgelerle çalışır."
+  },
+  {
+    "id": 26,
+    "terim": "Asenkron İşlem (async / await)",
+    "ingilizce": "Asynchronous JavaScript",
+    "hafta": 7,
+    "tanim": "Bir işlem beklerken programın diğer işleri yapmaya devam etmesini sağlar.",
+    "ornek": "Web erişimi gibi potansiyel olarak engelleyici olan etkinlikler için gereklidir."
+  },
+  {
+    "id": 27,
+    "terim": "response.ok Denetimi",
+    "ingilizce": "HTTP Response Status Check",
+    "hafta": 7,
+    "tanim": "Genellikle belirli bir durumda bir yanıtı döndürmek için kullanılır ve bu durum ,belirli bir işlemin başarılı bir şekilde tamamlanmış olduğunu belirtir.",
+    "ornek": "ASP.NET Core'da bir kontrol döngüsünün bir parçası olarak kullanılır ve belirli bir durumda bir HTTP 200 kodu ile bir yanıtı döndürür."
+  },
+  {
+    "id": 28,
+    "terim": "defer Özelliği",
+    "ingilizce": "Script Defer Attribute",
+    "hafta": 6,
+    "tanim": "Sayfa yüklenirken JavaScript dosyasının sayfa yüklenip HTML okunduktan sonra çalıştıran defter özelliği .",
+    "ornek": "JavaScript dosyasının sayfa yüklenirken yüklenmesini ve çalıştırılmasını erteleyerek sayfa düzenini korumayı sağlar."
+  },
+  {
+    "id": 29,
+    "terim": "Olay Dinleyici",
+    "ingilizce": "Event Listener",
+    "hafta": 6,
+    "tanim": "Bir web sayfasındaki belirli bir eylemin gerçekleşmesini bekleyen ve bu eylem gerçekleştiğinde önceden tanımlanmış bir kod bloğunu veya fonksiyonu tetikleyen mekanizmalardır.",
+    "ornek": "Günlük hayatımızda bir butona dokunarak lamba açmak neyse, dijital dünyada da bir butona tıklayarak menü açmak aynı mantığa dayanır."
+  },
+  {
+    "id": 30,
+    "terim": "Türkçe Küçük Harf Dönüşümü",
+    "ingilizce": "Turkish Locale Lowercase",
+    "hafta": 11,
+    "tanim": "Bir metindeki tüm büyük harfleri küçük harflere dönüştürmek için kullanılan JavaScript metodudur.",
+    "ornek": "Kullanıcının girdiği 'MERHABA DÜNYA' metninin 'merhaba dünya' şeklinde küçük harflere dönüştürülmesidir."
   }
 ]
