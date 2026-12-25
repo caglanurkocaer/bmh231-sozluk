@@ -33,7 +33,17 @@ function kartlariCiz(liste) {
     ornek.appendChild(ornekBaslik);
     ornek.appendChild(document.createTextNode(kavram.ornek));
     ornek.hidden = true;
-    
+ 
+
+    const ornekDugmesi = document.createElement("button");
+    ornekDugmesi.type = "button";
+    ornekDugmesi.className = "ornek-dugmesi";
+    ornekDugmesi.textContent = "Örneği göster";
+
+    ornekDugmesi.addEventListener("click", () => {
+      ornek.hidden = !ornek.hidden;
+      ornekDugmesi.textContent = ornek.hidden ? "Örneği göster" : "Örneği gizle";
+    });
     kart.append(baslik, haftaEtiketi, ornekDugmesi, tanim, ornek);
     kartListesi.appendChild(kart);
   }
